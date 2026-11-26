@@ -1,0 +1,6 @@
+LABORATÓRIO INTERATIVO — MATEMÁTICA VIVA
+
+Uso local: extraia todos os arquivos na mesma pasta e abra index.html.
+GitHub Pages: crie um repositório público laboratorio-interativo, envie os 16 arquivos HTML para a raiz, abra Settings > Pages, selecione Deploy from a branch, main e / (root), clique Save. O endereço será https://SEU-USUARIO.github.io/laboratorio-interativo/ após a publicação.
+Não é necessário banco de dados ou servidor.
+Os módulos novos são simuladores iniciais, sem banco de questões ou animação automática em todos os módulos.
